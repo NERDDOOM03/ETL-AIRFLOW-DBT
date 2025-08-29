@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv_*/
+.cache
+
+# secrets
+.env
+.env.*
+!.env.example
+
+
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+
+# dbt
+dbt/my_spotify_project/target/
+dbt/my_spotify_project/logs/
+dbt/my_spotify_project/tests/
+dbt/my_spotify_project/seeds/
+dbt/my_spotify_project/snapshots/
+dbt/my_spotify_project/.user.yml
+dbt/my_spotify_project/dbt_packages/
+
+# Docker
+*.log
+
+# Editors/OS
+.DS_Store
+.vscode/
+.idea/

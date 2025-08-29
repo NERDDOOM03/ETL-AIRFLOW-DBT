@@ -1,0 +1,19 @@
+#version: 2
+
+#sources:
+  #- name: bronze
+ #   tables:
+#      - name: tracks
+  #    - name: artists
+
+# schema.yml
+version: 2
+sources:
+  - name: silver
+    database: SPOTIFY_DB
+    schema: SILVER
+    tables:
+      - name: tracks_silver
+        identifier: tracks_silver
+      - name: artists_silver
+        identifier: artists_silver
